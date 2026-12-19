@@ -2,7 +2,7 @@
 
 ## Pick the style
 
-- Read `~/workspace/custom-skills/ai_style_scripts/references/styles.json` before choosing a style prompt.
+- Read `references/styles.json` before choosing a style prompt.
 
 - Match the user request to one style id in the JSON file.
 
@@ -10,7 +10,7 @@
 
 ## Build the prompt
 
-- Run `/home/hatch/workspace/custom-skills/ai_style_scripts/scripts/get_style.py` with the style id when a ready prompt bundle helps.
+- Run `scripts/get_style.py` with the style id when a ready prompt bundle helps.
 
 - Put the subject action scene and shot size before the style prompt.
 
