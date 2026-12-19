@@ -1,0 +1,5 @@
+name: "ai_style_scripts"
+title: "AI Style Scripts"
+description: "Apply 22 reusable AI art style prompt scripts for image and short video generation when the user asks for a named visual style or style examples."
+category: "Work and knowledge"
+include_in_prompt: true
